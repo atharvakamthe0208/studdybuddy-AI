@@ -1,11 +1,11 @@
 """
 StudyBuddy AI LangGraph workflow.
 
-    START
-      |
-      v
-  Orchestrator
-      |
+             START
+               |
+               v
+          Orchestrator
+               |
       +------------------+
       |                  |
       v                  v
